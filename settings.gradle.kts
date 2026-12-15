@@ -12,4 +12,3 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "BallSortBot"
-include(":app")
